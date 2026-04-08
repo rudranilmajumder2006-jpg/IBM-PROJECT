@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Guide</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <h2>Travel Guide</h2>
+    <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<!--  SEARCH BAR -->
+<div style="text-align:center; margin:20px;">
+    <input type="text" id="search" placeholder="Search places..." onkeyup="searchPlace()">
+</div>
+
+<!--  INTRO SECTION -->
+<section class="intro">
+    <h1>Welcome to Travel Guide</h1>
+    <p>
+        Discover beautiful places around the world based on your interests. 
+        Plan your next trip easily with our recommendations.
+    </p>
+</section>
+
+<!-- BEACH SECTION -->
+<section>
+    <h2>Beach Recommendation</h2>
+
+    <div class="image-group">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" alt="Tropical Beach">
+        <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21" alt="Sunset Beach">
+    </div>
+
+    <p>Relax at beautiful beaches with clear water and stunning sunsets.</p>
+</section>
+
+<!--  TEMPLE SECTION -->
+<section>
+    <h2>Temple Recommendation</h2>
+
+    <div class="image-group">
+
+        <div>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/7/74/Shore_Temple_-Mamallapuram_-Tamil_Nadu_-N-TN-C55.jpg" 
+                 alt="Shore Temple Mahabalipuram">
+            <p>Shore Temple (7th Century, Tamil Nadu)</p>
+        </div>
+
+        <div>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/Lingaraj_Temple_%2C_Bhubaneswar.jpg" 
+                 alt="Lingaraja Temple Odisha">
+            <p>Lingaraja Temple (11th Century, Odisha)</p>
+        </div>
+
+    </div>
+
+    <p>
+        Explore ancient Hindu temples that reflect India's rich history, architecture, 
+        and spiritual traditions.
+    </p>
+</section>
+
+<!--  COUNTRY SECTION -->
+<section>
+    <h2>Recommendation by Country</h2>
+
+    <div class="image-group">
+        <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34" alt="Paris Eiffel Tower">
+        <img src="https://images.unsplash.com/photo-1549692520-acc6669e2f0c" alt="Japan Street">
+    </div>
+
+    <p>Visit famous destinations like France and Japan.</p>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
